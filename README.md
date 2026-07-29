@@ -51,11 +51,11 @@ npx skills add https://github.com/GraceXie0727/grace-no-yesman --skill grace-no-
 
 把方案发给 Claude Code，说「审审这个方案」或 `/grace-no-yesman`。
 
-> 我打算裸辞全职做独立开发，审审这个方案
->
 > 我们准备砍掉免费版只做付费，帮我查查这个决策的逻辑
 >
-> 这是我的创业 idea，看看哪里站不住
+> 我打算辞职回老家开咖啡店，审审这个方案
+>
+> AI 刚给我出了个推广计划，帮我看看逻辑上有没有漏洞
 
 ## 致谢
 
