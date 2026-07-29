@@ -51,6 +51,12 @@ npx skills add https://github.com/GraceXie0727/grace-no-yesman --skill grace-no-
 
 把方案发给 Claude Code，说「审审这个方案」或 `/grace-no-yesman`。
 
+> 我打算日更小红书三个月冲一万粉，审审这个方案
+>
+> 我们准备砍掉免费版只做付费，帮我查查这个决策的逻辑
+>
+> 这是我的创业 idea，看看哪里站不住
+
 ## 致谢
 
 - 批评者这个角色最初的灵感来自 [Greg Isenberg (@gregisenberg)](https://x.com/gregisenberg) 关于 Builder vs Critic 对打模式的推文
