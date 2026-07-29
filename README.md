@@ -51,7 +51,7 @@ npx skills add https://github.com/GraceXie0727/grace-no-yesman --skill grace-no-
 
 把方案发给 Claude Code，说「审审这个方案」或 `/grace-no-yesman`。
 
-> 我打算日更小红书三个月冲一万粉，审审这个方案
+> 我打算裸辞全职做独立开发，审审这个方案
 >
 > 我们准备砍掉免费版只做付费，帮我查查这个决策的逻辑
 >
