@@ -49,7 +49,7 @@ npx skills add https://github.com/GraceXie0727/grace-no-yesman --skill grace-no-
 
 ## 使用
 
-把方案发给 Claude Code，说「审审这个方案」或 `/grace-no-yesman`。它只指出问题和方向，不替你重写——改是你自己的事。
+把方案发给 Claude Code，说「审审这个方案」或 `/grace-no-yesman`。
 
 ## 致谢
 
