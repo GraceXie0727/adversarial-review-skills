@@ -60,7 +60,7 @@ npx skills add https://github.com/GraceXie0727/grace-no-yesman --skill grace-no-
 ```
 
 ```
-AI 刚给我出了个方案，帮我看看逻辑上有没有漏洞
+AI 刚给我出了个方案，帮我看看逻辑上有没有问题
 ```
 
 ## 致谢
